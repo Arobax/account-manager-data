@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T21:11:40.498Z",
+  "updatedAt": "2026-12-03T21:12:07.585Z",
   "active": {
     "main": {
       "number": "000",
@@ -30,6 +30,11 @@
           "text": "synthèse rabelais",
           "done": false,
           "createdAt": "2026-12-03T21:11:40.498Z"
+        },
+        {
+          "text": "salle expo 3d",
+          "done": false,
+          "createdAt": "2026-12-03T21:12:07.585Z"
         }
       ]
     },
