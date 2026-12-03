@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T22:55:39.103Z",
+  "updatedAt": "2026-12-03T22:55:42.150Z",
   "active": {
     "main": {
       "number": "000",
@@ -13,8 +13,8 @@
       "subjects": []
     },
     "third": {
-      "number": null,
-      "address": null,
+      "number": "003",
+      "address": "daalathird003@proton.me",
       "subjects": []
     },
     "fourth": {
