@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T20:36:21.818Z",
+  "updatedAt": "2026-12-03T20:36:31.074Z",
   "active": {
     "main": {
       "number": "000",
@@ -11,8 +11,8 @@
       "address": "daalasecond002@proton.me"
     },
     "third": {
-      "number": null,
-      "address": null
+      "number": "002",
+      "address": "daalathird002@proton.me"
     },
     "fourth": {
       "number": "000",
