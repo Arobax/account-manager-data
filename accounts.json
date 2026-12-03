@@ -1,26 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T20:36:31.074Z",
+  "updatedAt": "2026-12-03T21:05:36.748Z",
   "active": {
     "main": {
       "number": "000",
-      "address": "daalamain000@proton.me"
+      "address": "daalamain000@proton.me",
+      "subjects": []
     },
     "second": {
       "number": "002",
-      "address": "daalasecond002@proton.me"
+      "address": "daalasecond002@proton.me",
+      "subjects": []
     },
     "third": {
       "number": "002",
-      "address": "daalathird002@proton.me"
+      "address": "daalathird002@proton.me",
+      "subjects": []
     },
     "fourth": {
       "number": "000",
-      "address": "daalafourth000@proton.me"
+      "address": "daalafourth000@proton.me",
+      "subjects": [
+        {
+          "text": "fin étiquettes - maquette bio",
+          "done": false,
+          "createdAt": "2026-12-03T21:05:36.748Z"
+        }
+      ]
     },
     "fifth": {
       "number": "000",
-      "address": "daalafifth000@proton.me"
+      "address": "daalafifth000@proton.me",
+      "subjects": []
     }
   },
   "archive": [
@@ -29,28 +40,32 @@
       "number": "000",
       "address": "daalasecond000@proton.me",
       "archivedAt": "2026-09-23T15:43:21.394Z",
-      "status": "obsolete"
+      "status": "obsolete",
+      "subjects": []
     },
     {
       "function": "second",
       "number": "001",
       "address": "daalasecond001@proton.me",
       "archivedAt": "2026-10-18T01:33:14.844Z",
-      "status": "obsolete"
+      "status": "obsolete",
+      "subjects": []
     },
     {
       "function": "third",
       "number": "000",
       "address": "daalathird000@proton.me",
       "archivedAt": "2026-11-11T16:52:56.183Z",
-      "status": "obsolete"
+      "status": "obsolete",
+      "subjects": []
     },
     {
       "function": "third",
       "number": "001",
       "address": "daalathird001@proton.me",
       "archivedAt": "2026-12-03T20:36:21.818Z",
-      "status": "obsolete"
+      "status": "obsolete",
+      "subjects": []
     }
   ]
 }
