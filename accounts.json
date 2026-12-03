@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T21:12:07.585Z",
+  "updatedAt": "2026-12-03T22:55:39.103Z",
   "active": {
     "main": {
       "number": "000",
@@ -13,8 +13,8 @@
       "subjects": []
     },
     "third": {
-      "number": "002",
-      "address": "daalathird002@proton.me",
+      "number": null,
+      "address": null,
       "subjects": []
     },
     "fourth": {
@@ -74,6 +74,14 @@
       "number": "001",
       "address": "daalathird001@proton.me",
       "archivedAt": "2026-12-03T20:36:21.818Z",
+      "status": "obsolete",
+      "subjects": []
+    },
+    {
+      "function": "third",
+      "number": "002",
+      "address": "daalathird002@proton.me",
+      "archivedAt": "2026-12-03T22:55:39.103Z",
       "status": "obsolete",
       "subjects": []
     }
