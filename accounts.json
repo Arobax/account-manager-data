@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:08:33.814Z",
+  "updatedAt": "2026-12-04T01:08:39.966Z",
   "active": {
     "main": {
       "number": "000",
@@ -8,7 +8,7 @@
       "subjects": [
         {
           "text": "faux test",
-          "done": false,
+          "done": true,
           "createdAt": "2026-12-04T01:08:33.814Z"
         }
       ]
