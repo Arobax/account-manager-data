@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T22:55:42.150Z",
+  "updatedAt": "2026-12-04T00:55:07.023Z",
   "active": {
     "main": {
       "number": "000",
@@ -15,7 +15,13 @@
     "third": {
       "number": "003",
       "address": "daalathird003@proton.me",
-      "subjects": []
+      "subjects": [
+        {
+          "text": "animation ADN",
+          "done": false,
+          "createdAt": "2026-12-04T00:55:07.023Z"
+        }
+      ]
     },
     "fourth": {
       "number": "000",
