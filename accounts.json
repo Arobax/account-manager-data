@@ -1,17 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:08:39.966Z",
+  "updatedAt": "2026-12-04T01:08:45.166Z",
   "active": {
     "main": {
       "number": "000",
       "address": "daalamain000@proton.me",
-      "subjects": [
-        {
-          "text": "faux test",
-          "done": true,
-          "createdAt": "2026-12-04T01:08:33.814Z"
-        }
-      ]
+      "subjects": []
     },
     "second": {
       "number": "002",
