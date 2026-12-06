@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:41:37.690Z",
+  "updatedAt": "2026-12-06T18:15:36.199Z",
   "active": {
     "main": {
       "number": "000",
@@ -24,25 +24,9 @@
       ]
     },
     "fourth": {
-      "number": "000",
-      "address": "daalafourth000@proton.me",
-      "subjects": [
-        {
-          "text": "fin étiquettes - maquette bio",
-          "done": false,
-          "createdAt": "2026-12-03T21:05:36.748Z"
-        },
-        {
-          "text": "synthèse rabelais",
-          "done": false,
-          "createdAt": "2026-12-03T21:11:40.498Z"
-        },
-        {
-          "text": "salle expo 3d",
-          "done": false,
-          "createdAt": "2026-12-03T21:12:07.585Z"
-        }
-      ]
+      "number": null,
+      "address": null,
+      "subjects": []
     },
     "fifth": {
       "number": "000",
@@ -96,6 +80,30 @@
       "archivedAt": "2026-12-03T22:55:39.103Z",
       "status": "obsolete",
       "subjects": []
+    },
+    {
+      "function": "fourth",
+      "number": "000",
+      "address": "daalafourth000@proton.me",
+      "archivedAt": "2026-12-06T18:15:36.199Z",
+      "status": "obsolete",
+      "subjects": [
+        {
+          "text": "fin étiquettes - maquette bio",
+          "done": false,
+          "createdAt": "2026-12-03T21:05:36.748Z"
+        },
+        {
+          "text": "synthèse rabelais",
+          "done": false,
+          "createdAt": "2026-12-03T21:11:40.498Z"
+        },
+        {
+          "text": "salle expo 3d",
+          "done": false,
+          "createdAt": "2026-12-03T21:12:07.585Z"
+        }
+      ]
     }
   ]
 }
