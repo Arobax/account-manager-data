@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:15:36.199Z",
+  "updatedAt": "2026-12-07T00:58:54.222Z",
   "active": {
     "main": {
       "number": "000",
@@ -10,7 +10,13 @@
     "second": {
       "number": "002",
       "address": "daalasecond002@proton.me",
-      "subjects": []
+      "subjects": [
+        {
+          "text": "eff bloc comm",
+          "done": false,
+          "createdAt": "2026-12-07T00:58:54.222Z"
+        }
+      ]
     },
     "third": {
       "number": "003",
