@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:53:12.513Z",
+  "updatedAt": "2026-12-07T16:54:42.055Z",
   "active": {
     "main": {
       "number": "000",
@@ -53,6 +53,11 @@
           "text": "Modifs expo file",
           "done": false,
           "createdAt": "2026-12-04T01:41:37.690Z"
+        },
+        {
+          "text": "synth ccp 2",
+          "done": false,
+          "createdAt": "2026-12-07T16:54:42.055Z"
         }
       ]
     }
