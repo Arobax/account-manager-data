@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T03:43:32.800Z",
+  "updatedAt": "2026-12-23T03:43:38.386Z",
   "active": {
     "main": {
       "number": "000",
@@ -127,7 +127,7 @@
         },
         {
           "text": "salle expo 3d",
-          "done": false,
+          "done": true,
           "createdAt": "2026-12-03T21:12:07.585Z"
         }
       ]
