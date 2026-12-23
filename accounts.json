@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T03:43:43.968Z",
+  "updatedAt": "2026-12-23T03:43:47.304Z",
   "active": {
     "main": {
       "number": "000",
@@ -56,7 +56,7 @@
       "subjects": [
         {
           "text": "Modifs expo file",
-          "done": false,
+          "done": true,
           "createdAt": "2026-12-04T01:41:37.690Z"
         },
         {
