@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T03:43:38.386Z",
+  "updatedAt": "2026-12-23T03:43:43.968Z",
   "active": {
     "main": {
       "number": "000",
@@ -61,7 +61,7 @@
         },
         {
           "text": "synth ccp 2",
-          "done": false,
+          "done": true,
           "createdAt": "2026-12-07T16:54:42.055Z"
         }
       ]
