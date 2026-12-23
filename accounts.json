@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T03:43:47.304Z",
+  "updatedAt": "2026-12-23T03:43:54.329Z",
   "active": {
     "main": {
       "number": "000",
@@ -13,7 +13,7 @@
       "subjects": [
         {
           "text": "eff bloc comm",
-          "done": false,
+          "done": true,
           "createdAt": "2026-12-07T00:58:54.222Z"
         },
         {
