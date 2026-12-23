@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T16:54:42.055Z",
+  "updatedAt": "2026-12-23T03:42:03.660Z",
   "active": {
     "main": {
       "number": "000",
@@ -20,6 +20,11 @@
           "text": "synth cpc",
           "done": false,
           "createdAt": "2026-12-07T15:53:12.513Z"
+        },
+        {
+          "text": "All bal rétho édit",
+          "done": false,
+          "createdAt": "2026-12-23T03:42:03.660Z"
         }
       ]
     },
